@@ -1,5 +1,7 @@
 # CloudShip
 
+![Is this release ready? Hold a release when a test fails or a critical finding remains open. release: v1   ·   decision: ready](assets/project-illustration.jpg)
+
 **Portfolio project #14**  
 **Target roles:** Cloud & DevOps  
 **Suggested stack:** Azure DevOps, Docker, AWS, SonarQube, Trivy
