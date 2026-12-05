@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "Builds evaluated": 3,
+    "Ready to deploy": 1,
+    "Held for review": 2
+  },
+  "rows": [
+    {
+      "candidate": "build-101",
+      "failed_tests": 0,
+      "critical_findings": 0,
+      "decision": "ready"
+    },
+    {
+      "candidate": "build-102",
+      "failed_tests": 0,
+      "critical_findings": 2,
+      "decision": "hold"
+    },
+    {
+      "candidate": "build-103",
+      "failed_tests": 1,
+      "critical_findings": 0,
+      "decision": "hold"
+    }
+  ]
+}

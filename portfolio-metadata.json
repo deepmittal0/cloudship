@@ -1,0 +1,14 @@
+{
+  "description": "Evaluates release readiness from test failures and critical findings, with a worked example of a release hold.",
+  "topics": [
+    "docker",
+    "continuous-integration",
+    "release-engineering",
+    "devops",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "8374f50eae3db3a1608fe7e1ab72ffd453f6fdac"
+}
